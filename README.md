@@ -2,11 +2,7 @@
 <h1 align="center">Merhaba,ben zuko</h1>
 <h3 align="center">Ben bir siber güvenlik uzmanı ve yazılımcıyım</h3>
 
-- Şuanda bir forum uygulaması üstünde çalışıyorum.
-
-- Bana sor **siber güvenlik ile ilgili konular ve yazılım ile ilgili konular**
-
-- 📫 Bana nasıl ulaşabilirsiniz? **zukonizim@gmail.com**
+- 📫 Bana nasıl ulaşabilirsiniz? **zuko@exelans.store**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
